@@ -1,0 +1,78 @@
+{
+  "projectName": "Operator OS Core",
+  "slug": "operator-os-core",
+  "stack": "agent-goods-pack",
+  "branchName": "factory/v0.1-onboard",
+  "stories": [
+    {
+      "id": "story-001",
+      "title": "Onboard repository for factory improve loops",
+      "priority": 1,
+      "passes": true,
+      "file": "stories/story-001-onboard-factory-repo.md",
+      "description": "Establish factory planning/build state for Operator OS Core with lane marker, story scaffolding, minimal quality gates, and a shippable static entrypoint.",
+      "acceptance": "prd.json exists with valid story metadata, tests pass via pytest -q, and root index.html exists for web target detection.",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-002",
+      "title": "Add buyer fulfillment checklist and post-purchase confidence assets",
+      "priority": 2,
+      "passes": true,
+      "file": "stories/story-002-fulfillment-checklist.md",
+      "description": "Add FULFILLMENT.md manifest + verification steps + support path. Update references in GETTING-STARTED, README, USAGE, notion setup. Tighten fulfillment confidence and reduce hesitation at premium checkout for the one-time pack.",
+      "acceptance": "FULFILLMENT.md exists with exact deliverable list and steps; key docs reference it; pytest -q still passes.",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-003",
+      "title": "Tighten operator-proof copy across sales and marketing assets",
+      "priority": 3,
+      "passes": true,
+      "file": "stories/story-003-tighten-operator-copy.md",
+      "description": "Tighten SALES.md, marketing/landing-copy.md, index.html, README, GETTING-STARTED for concise operator voice. Add value stack. Reduce hesitation with precise language while keeping zero fabricated claims.",
+      "acceptance": "Copy in named files is tighter and decision-oriented; existing positioning tests + gates pass.",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-004",
+      "title": "Strengthen launch and distribution assets for conversion loops",
+      "priority": 4,
+      "passes": true,
+      "file": "stories/story-004-strengthen-launch-distribution.md",
+      "description": "Make LAUNCH-ASSETS.md lead magnets and posts copy-paste ready, add conversion experiments section, expand variants, cross-link from SALES. Support repeatable factory improve on distribution.",
+      "acceptance": "Ready-to-post blocks present; conversion notes added; pytest -q passes (launch assets seller-side).",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-005",
+      "title": "Add explicit upgrade path and position as recurring funnel entry",
+      "priority": 5,
+      "passes": true,
+      "file": "stories/story-005-upgrade-path-recurring-funnel.md",
+      "description": "Create UPGRADE.md with concrete v1.1 unlocks and entitlement limitations. Surface upgrade path references in SALES, marketing, README, GETTING-STARTED, LAUNCH, index. Aligns pack to recurring north star as funnel.",
+      "acceptance": "UPGRADE.md present with v1.1 list; buyer/seller docs reference path; gates green.",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-006",
+      "title": "Add proven buy path record and verification",
+      "priority": 6,
+      "passes": true,
+      "file": "stories/story-006-proven-buy-path.md",
+      "description": "Create BUY-VERIFICATION.md with dated probe steps + honest result. Add CTA presence tests to pack integrity. Update launch notes. Addresses 'proven buy path' bar item.",
+      "acceptance": "Verification doc + test assertions exist and pass; URL/CTA validated locally; pytest -q green.",
+      "gate": "pytest -q"
+    },
+    {
+      "id": "story-007",
+      "title": "Add copy honesty and no-fabrication test gates for conversion loops",
+      "priority": 7,
+      "passes": true,
+      "file": "stories/story-007-copy-integrity-gates.md",
+      "description": "Extend test_pack_integrity.py (or new test module) with scans forbidding fabricated metrics/testimonials and requiring honesty markers across buyer/sales/launch copy. Enables safe future conversion experiments.",
+      "acceptance": "New integrity tests exist, pass on current honest content, and would catch violations; full pytest -q passes.",
+      "gate": "pytest -q"
+    }
+  ]
+}
